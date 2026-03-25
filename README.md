@@ -45,7 +45,7 @@ If the player has played before, their new score is added to their existing scor
 Want to see how you rank? Choose the Leaderboard option from the home screen. Want to rage-quit like a true gamer? Choose Exit Game.
 
 ### 🚀 Features:
-- 🎲 Real-time trivia pulled from OpenTDB
+- 🎲 Real-time trivia pulled from the trivia api
 - 🎯 Choose your own difficulty and number of questions
 - 📋 Clean and readable question display with tabulate
 - 🧠 Basic input validation and error handling
